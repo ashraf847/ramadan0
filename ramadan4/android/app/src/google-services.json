@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "113945110333",
+    "project_id": "ramadan-a5bca",
+    "storage_bucket": "ramadan-a5bca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113945110333:android:81fcbfc203edd9be2b0754",
+        "android_client_info": {
+          "package_name": "com.example.ramadan4"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "113945110333-1tq3qfbcbqi2sjm8ji3a10m8qncl1afe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ramadan4",
+            "certificate_hash": "9ce8b7eca309950b367ad49b22c43dd9e45e3c94"
+          }
+        },
+        {
+          "client_id": "113945110333-m6k85sfmbml96c60f3igtkhm87gbetoh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2bNOCZPGPF-ZCJEHjGIfRN240sUg5mIA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "113945110333-c1ldif6jc110a6djl3vn2l532kjffprd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
